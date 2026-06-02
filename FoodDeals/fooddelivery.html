@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <link rel="shortcut icon" href="../images/FoodDeals/favicon.png" type="image/x-icon">
+    
+    <title>Food Deals</title>
+    <style>
+        .food-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px,1fr));
+            gap: 20px;
+        }
+        .food-item {
+            border: 0.5px solid rgb(221, 52, 5);
+            border-radius: 8px;
+            padding: 15px;
+            text-align: center;
+            background: #fff;
+            box-shadow: 0px 0px 10px rgba(221, 52, 5, 0.2);
+        }
+        .food-item h3 {
+            font-family: 'Courier New';
+            font-size: 18px;
+            margin: 10px 0 5px;
+        }
+        .food-item p {
+            font-family: 'Courier New';
+            font-size: 16px;
+            color: rgb(221, 52, 5);
+        }
+        .food-item img {
+            width: 200px; 
+            height: 150px;
+            object-fit: fill;
+            border-radius: 6px;
+        }
+        nav {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+            background-color: white;
+            border-bottom: 1px solid rgb(221, 52, 5);
+            box-shadow: 0px 0px 10px rgba(221, 52, 5, 0.5);
+        }
+        nav label {
+            color: rgb(66, 63, 63);
+            font-family: 'Courier New';
+            font-size: 20px;
+            font-style: italic;
+            margin: 15px;
+            text-decoration: underline;
+            text-decoration-color: rgb(221, 52, 5);
+            text-decoration-thickness: 1px;
+            text-underline-offset: 5px;
+        }
+        .navtitle {
+            color: rgb(221, 52, 5);
+            font-family: 'Courier New';
+            font-weight: bold ;
+            font-size: 25px;
+        }
+        .nav-icon {
+            border: 1px solid rgb(221, 52, 5);
+            border-radius: 15px;
+            width: 50px;
+            height: 50px;
+            margin-right: 5px;
+        }
+        nav div {
+            align-items: center;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            margin: 10px;
+        }
+        .search-wrapper {
+            flex: 1;
+            min-width: 0;
+            margin: 20px;
+        }
+        .search-wrapper input {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid rgb(221, 52, 5);
+            border-radius: 10px;
+            font-size: 16px;
+            font-family: 'Courier New';
+            font-style: italic;
+        }
+        .login-button {
+            color: white;
+            background-color: rgb(221, 52, 5);
+            font-family: 'Courier New';
+            font-size: 20px;
+            font-style: italic;
+            margin: 10px;
+            border: none;
+            border-radius: 15px;
+            width: 100px;
+            height: 40px;
+        }
+        nav span {
+            margin: 10px;
+            border-right: 1px solid rgb(221, 52, 5);
+            height: 40px;
+        }
+        .carousel {
+            width: 100vw;
+            overflow: hidden;
+            background-color: #f3e7e3;
+            box-shadow: 0px 0px 15px rgba(216, 12, 12, 0.2);
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+    .slides {
+      display: flex;
+      transition: transform 0.5s ease-in-out;
+    }
+
+    .slide {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        min-width: 100%;
+        height: 250px;
+        background-size: cover;
+        background-position: center;
+    }
+    .slide img {
+        width: 250px;
+        height: 250px;
+    }
+    .offers-text {
+        display: flex;
+        flex-direction: column;
+        justify-content: left;
+        align-items: left;
+        margin: 20px;
+    }
+
+    .slide h2 {
+        font-family: 'Courier New';
+        font-size: 30px;
+    }
+    .slide p {
+        font-family: 'Courier New';
+        font-size: 18px;
+        color: rgb(221, 52, 5);
+
+    }
+    .slides button {
+        color: white;
+        background-color: rgb(221, 52, 5);
+        font-family: 'Courier New';
+        font-size: 20px;
+        border: none;
+        border-radius: 15px;
+        width: 200px;
+        height: 40px;
+    }
+    /* Pagination dots */
+    .pagination {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .dot {
+      height: 12px;
+      width: 12px;
+      margin: 0 5px;
+      background-color: #ccc;
+      border-radius: 50%;
+      display: inline-block;
+      cursor: pointer;
+    }
+
+    .dot.active {
+      background-color: rgb(221, 52, 5);
+    }
+    </style>
+</head>
+<body>
+    <nav>
+        <div>
+            <img class="nav-icon" src="../images/FoodDeals/fooddeals.png">
+            <label style="text-decoration: none; font-size: 30px; font-weight: bold; margin: 0px;" class="navtitle">Food Deals</label>
+        </div>
+        <div><span></span></div>
+        <div>
+            <label>Order Online</label>
+            <label>Dine Out</label>
+        </div>
+        <div class="search-wrapper">
+            <input type="search" placeholder="Search for restaurant, cuisine or a dish">
+        </div>
+        <div><span></span></div>
+        <div>
+            <img class="nav-icon" src="../images/FoodDeals/cart_button_icon.png" />
+            <button class="login-button">Login</button>
+        </div>
+    </nav>
+
+  <!-- Template for carousel slide -->
+<template id="offer-template">
+  <div class="slide">
+    <div class="offers-text">
+         <h2></h2>
+        <p></p>
+        <button>Order Now</button>
+    </div>
+    <img loading="lazy">
+  </div>
+</template>
+
+<div class="carousel">
+  <div class="slides" id="slides"></div>
+</div>
+<div class="pagination" id="pagination"></div>
+
+<!-- Template for food item -->
+<template id="food-template">
+  <div class="food-item">
+    <img loading="lazy">
+    <h3></h3>
+    <p></p>
+  </div>
+</template>
+
+<h2 style="font-family: 'Courier New'; font-size: 24px; font-style: italic;">Featured Food Items</h2>
+<div class="food-grid" id="foodGrid"></div>
+
+
+<script>
+async function loadOffers() {
+  // Example API response
+  const offers = await fetch('./api/offers.json').then(res => res.json());
+
+  const template = document.getElementById('offer-template');
+  const slidesContainer = document.getElementById('slides');
+  const pagination = document.getElementById('pagination');
+
+  offers.forEach((offer, index) => {
+    const clone = template.content.cloneNode(true);
+    clone.querySelector('h2').textContent = offer.title;
+    clone.querySelector('p').textContent = offer.desc;
+    clone.querySelector('.slide').style.background = offer.color;
+    
+
+    const img = clone.querySelector('img');
+    img.src = offer.img;
+    img.alt = offer.title;
+
+    slidesContainer.appendChild(clone);
+
+    const dot = document.createElement('span');
+    dot.className = 'dot' + (index === 0 ? ' active' : '');
+    dot.onclick = () => showSlide(index);
+    pagination.appendChild(dot);
+  });
+}
+
+let currentSlide = 0;
+function showSlide(index) {
+  currentSlide = index;
+  document.getElementById('slides').style.transform = `translateX(-${index * 100}%)`;
+  document.querySelectorAll('.dot').forEach(dot => dot.classList.remove('active'));
+  document.querySelectorAll('.dot')[index].classList.add('active');
+}
+
+loadOffers();
+
+async function loadFoodItems() {
+  // Example API response
+  const foodItems = await fetch('./api/food.json').then(res => res.json());
+
+  const template = document.getElementById('food-template');
+  const grid = document.getElementById('foodGrid');
+
+  foodItems.forEach(item => {
+    const clone = template.content.cloneNode(true);
+    const img = clone.querySelector('img');
+    img.src = item.img;
+    img.alt = item.name;
+    clone.querySelector('h3').textContent = item.name;
+    clone.querySelector('p').textContent = item.price;
+    grid.appendChild(clone);
+  });
+}
+
+loadFoodItems();
+</script>
+</body>
+</html>

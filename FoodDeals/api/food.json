@@ -1,0 +1,9 @@
+[
+  { "name": "Cheese Pepperoni Pizza", "price": "$12.50", "img": "../images/FoodDeals/pizza.png"},
+  { "name": "Fresh Fries", "price": "$10.50", "img": "../images/FoodDeals/freshfries.png" },
+  { "name": "Baked Salmon", "price": "$90.00", "img": "../images/FoodDeals/salmon-baked.png" },
+  { "name": "Pastrey", "price": "$15.00", "img": "../images/FoodDeals/pastrey.png" },
+  { "name": "Chicken Wings", "price": "$25.00", "img": "../images/FoodDeals/chicken-wings.png" },
+  { "name": "Baked Steak", "price": "$150.00", "img": "../images/FoodDeals/steak.png" },
+  { "name": "Double BBQ Cheeseburger", "price": "$30.00", "img": "../images/FoodDeals/burger.png" }
+]

@@ -1,0 +1,5 @@
+[
+  { "title": "50% OFF on First Order from Burger King", "desc": "Use code FIRSTORDER","color": "#ecb2a2;", "img":"../images/FoodDeals/pizza.png" },
+  { "title": "Buy 1 French Fries free on first order", "desc": "On selected pizzas", "color": "#ecb2a2;", "img":"../images/FoodDeals/freshfries.png" },
+  { "title": "10% OFF on Salmon, Weekend Special ", "desc": "Flat 10% off", "color": "#ecb2a2;", "img":"../images/FoodDeals/salmon-baked.png" }
+]
